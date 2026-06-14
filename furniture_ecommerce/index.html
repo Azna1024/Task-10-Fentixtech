@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FURNITUR – Your Future Interior</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+ 
+  <!-- ===== NAVBAR ===== -->
+ <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <img src="assets/logo.png" alt="Furnitur Logo" width="34" height="34">
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">FURNITUR<sup>™</sup></span>
+          <span class="logo-sub">YOUR FUTURE INTERIOR</span>
+        </div>
+      </a>
+ 
+      <div class="nav-search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="searchInput" placeholder="Search something" />
+      </div>
+ 
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">HOME</a>
+        <div class="nav-dropdown">
+          <a href="#shop" class="nav-link">SHOP <span class="arrow">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="javascript:void(0)" onclick="filterCategory('all')">All Products</a>
+            <a href="javascript:void(0)" onclick="filterCategory('sofa')">Sofas</a>
+            <a href="javascript:void(0)" onclick="filterCategory('chair')">Chairs</a>
+            <a href="javascript:void(0)" onclick="filterCategory('table')">Tables</a>
+            <a href="javascript:void(0)" onclick="filterCategory('lamp')">Lamps</a>
+          </div>
+        </div>
+        <a href="#blog" class="nav-link">BLOG</a>
+        <a href="#about" class="nav-link">ABOUT US</a>
+      </nav>
+ 
+      <div class="nav-actions">
+        <button class="action-btn" id="wishlistBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          LOVE
+        </button>
+        <button class="action-btn cart-action" id="cartBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          CART <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+ 
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <img src="assets/hero.jpg" alt="Furniture Gallery Hero" class="hero-bg-img" />
+      <div class="hero-content">
+        <p class="hero-eyebrow">WELCOME TO OUR</p>
+        <h1 class="hero-title">FURNITURE<br />GALLERY</h1>
+        <div class="hero-divider"></div>
+        <p class="hero-browse">BROWSE OUR SELECTIONS</p>
+        <p class="hero-desc">Featuring sleek designs and innovative materials that seamlessly blend form and function.</p>
+      </div>
+    </div>
+  </section>
+ <section class="feature-cards">
+  
+ <div class="feat-card feat-light-bg">
+  <div class="feat-img-wrapper dual-images top-img">
+    <img src="assets/hanging-light1.png" alt="Hanging Light Black" class="feat-img light-one" />
+    <img src="assets/hanging-light2.png" alt="Hanging Light White" class="feat-img light-two" />
+  </div>
+  
+  <div class="feat-body">
+    <h3>HANGING LIGHT</h3>
+    <p>Upgrade your space with our modern hanging light, featuring sleek lines, energy-efficient LED lighting, and adjustable height.</p>
+    <a href="#" class="feat-link">View more &rsaquo;</a>
+  </div>
+</div>
+
+  <div class="feat-card feat-sofa-bg central-card">
+    <div class="feat-body central-body">
+      <h3>DESIGNED SOFA</h3>
+      <p>Introducing our newest sofa, the perfect combination of style and comfort, designed to elevate your living space and provide ultimate relaxation.</p>
+      <a href="#" class="feat-link">View more &rsaquo;</a>
+    </div>
+    <div class="feat-img-wrapper bottom-img">
+      <img src="assets/sofa.png" alt="Designed Sofa" class="feat-img" />
+    </div>
+  </div>
+
+  <div class="feat-card feat-light-bg">
+    <div class="feat-body">
+      <h3>NOVA CHAIR</h3>
+      <p>a stylish and comfortable addition to any room, with its sleek design and plush cushions creating the ultimate seating experience.</p>
+      <a href="#" class="feat-link">View more &rsaquo;</a>
+    </div>
+    <div class="feat-img-wrapper bottom-img">
+      <img src="assets/nova-chair.png" alt="Nova Chair" class="feat-img" />
+    </div>
+  </div>
+ </section>
+ <section class="trusted-section">
+  <p class="trusted-label">TRUSTED BY</p>
+  
+  <div class="trusted-logos-container">
+    <div class="logo-item"><img src="assets/logo1.png" alt="Aspen Online" /></div>
+    <div class="logo-item"><img src="assets/logo2.png" alt="Crop and Highlight" /></div>
+    <div class="logo-item"><img src="assets/logo3.png" alt="N Logo" /></div>
+    <div class="logo-item"><img src="assets/logo4.png" alt="Milssy" /></div>
+    <div class="logo-item"><img src="assets/logo5.png" alt="Peppermint" /></div>
+    <div class="logo-item"><img src="assets/logo6.png" alt="Pixie Labs" /></div>
+  </div>
+  
+  <div class="trusted-logos-container">
+    <div class="logo-item"><img src="assets/logo3.png" alt="N Logo" /></div>
+    <div class="logo-item"><img src="assets/logo6.png" alt="Pixie Labs" /></div>
+    <div class="logo-item"><img src="assets/logo5.png" alt="Peppermint" /></div>
+    <div class="logo-item"><img src="assets/logo4.png" alt="Milssy" /></div>
+    <div class="logo-item"><img src="assets/logo1.png" alt="Aspen Online" /></div>
+    <div class="logo-item"><img src="assets/logo2.png" alt="Crop and Highlight" /></div>
+  </div>
+</section>
+
+</section>
+ <section class="products-section" id="shop">
+    <h2 class="section-title">FEATURED PRODUCTS</h2>
+    
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-tab active" data-cat="all">ALL</button>
+      <button class="filter-tab" data-cat="sale">ON SALE</button>
+      <button class="filter-tab" data-cat="sofa">SOFA</button>
+      <button class="filter-tab" data-cat="lamp">HANGING LIGHT</button>
+    </div>
+
+    <div class="no-results" id="noResults" style="display:none; padding: 40px; text-align: center; font-weight: 500; color: #666; font-family: inherit;">
+      <p>No products found for your search.</p>
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+  </section>
+
+  <section class="why-section" id="about">
+  <h2 class="section-title">WHY CHOOSE US?</h2>
+  
+  <div class="why-grid">
+    
+    <div class="why-item">
+      <div class="why-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </div>
+      <h4 class="why-item-title">GLOBAL DELIVERY</h4>
+      <p class="why-item-desc">Experience Hassle-Free Shipping and Seamless Global Connectivity with Our Trustworthy and Efficient Delivery Service, Bringing the World to Your Fingertips!</p>
+    </div>
+
+    <div class="why-item">
+      <div class="why-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14"/><polyline points="16.5 9.4 7.55 4.24"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
+      </div>
+      <h4 class="why-item-title">FREE SHIPPING</h4>
+      <p class="why-item-desc">Shop to Your Heart's Content Without Worrying About Shipping Costs: Our Free Shipping Service Delivers Your Purchases with a Smile, Straight to Your Doorstep!</p>
+    </div>
+
+    <div class="why-item">
+      <div class="why-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </div>
+      <h4 class="why-item-title">24/7 SUPPORTING</h4>
+      <p class="why-item-desc">Shop with Confidence Anytime, Anywhere: Our Free Shipping Service Comes with 24/7 Support to Ensure Your Packages Arrive Safely and On Time!</p>
+    </div>
+
+    <div class="why-item">
+      <div class="why-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      </div>
+      <h4 class="why-item-title">DAILY EMAIL</h4>
+      <p class="why-item-desc">Stay Up-to-Date with Your Deliveries: Enjoy the Convenience of Daily Email Updates with Our Free Shipping Service, Making Your Online Shopping Experience Even More Enjoyable!</p>
+    </div>
+
+    <div class="why-item">
+      <div class="why-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="7" y1="15" x2="7.01" y2="15"/><line x1="11" y1="15" x2="13" y2="15"/></svg>
+      </div>
+      <h4 class="why-item-title">EASY PAYMENT</h4>
+      <p class="why-item-desc">Shop and Pay with Ease: Our Free Shipping Service Not Only Delivers Your Packages for Free, but Also Offers Easy Payment Options, Making Your Shopping Experience a Breeze!</p>
+    </div>
+
+    <div class="why-item">
+      <div class="why-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/><circle cx="12" cy="8" r="3" stroke-dasharray="2,2"/></svg>
+      </div>
+      <h4 class="why-item-title">MONTHLY VOUCHER</h4>
+      <p class="why-item-desc">More Than Just Free Shipping: Our Service Rewards Your Loyalty with Monthly Vouchers, Giving You More Reasons to Shop and Save on Your Favorite Products!</p>
+    </div>
+
+  </div>
+</section>
+    <section class="promo-banner">
+  <div class="promo-container">
+    
+    <div class="promo-col promo-details">
+      <h2 class="promo-title">MODERN BRONZE<br>HANGING LIGHT</h2>
+      <div class="promo-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      
+      <div class="promo-price-box">
+        <span class="old-price">$3252.41</span>
+        <div class="current-price-row">
+          <span class="new-price">$2352.41</span>
+          <span class="discount-badge">-30%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="promo-col promo-image-box">
+      <img src="assets/bronze-lights.png" alt="Modern Bronze Hanging Lights" class="promo-img" />
+    </div>
+
+    <div class="promo-col promo-action">
+      <p class="promo-desc">
+        Stunning lighting fixture that combines contemporary style with timeless elegance. Featuring a sleek and minimalist design, this hanging light is crafted from high-quality bronze and finished with a smooth and lustrous surface.
+      </p>
+      <a href="#" class="btn-buy-now">BUY NOW</a>
+    </div>
+
+  </div>
+</section>
+ 
+  <!-- ===== REVIEWS ===== -->
+  <section class="reviews-section" id="reviews">
+    <h2 class="section-title">REVIEWD BY CUSTOMERS</h2>
+    <p class="reviews-sub">WHAT OUR CUSTOMERS THINK ABOUT US?</p>
+    <div class="reviews-slider" id="reviewsSlider">
+      <div class="review-prev review-side">
+        <p>"Very modern armchair! The leather upholstery is incredibly and can be easily incorporated into..."</p>
+      </div>
+      <div class="review-main">
+        <div class="review-avatar">
+          <img src="assets/avatar.jpg" alt="Larry Jonhson" />
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <blockquote>"The sofa is not only incredibly stylish, but also very comfortable to lounge on. The clean lines and minimalist design make it a perfect fit for my modern living room, and the neutral color scheme allows me to easily incorporate other accent pieces. The sofa is also very sturdy and well-constructed, so I know it will last me for years to come."</blockquote>
+        <cite>— Larry Jonhson —</cite>
+      </div>
+      <div class="review-next review-side">
+        <p>"Vintage feel that is sure to impress with ample space for family members and quality materials used in its construction..."</p>
+      </div>
+    </div>
+    <div class="review-dots">
+      <span class="dot"></span>
+      <span class="dot active"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+ 
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>CUSTOMER SERVICE</h4>
+        <ul>
+          <li><a href="#">Help &amp; FAQs</a></li>
+          <li><a href="#">Return &amp; Refund</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Customs and Taxes</a></li>
+          <li><a href="#">Customer's Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>COMPANY</h4>
+        <ul>
+          <li><a href="#">About Japan with love</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Special Deals &amp; Offers</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>HELP CENTER</h4>
+        <ul>
+          <li><a href="#">Order Information</a></li>
+          <li><a href="#">Shipping Options</a></li>
+          <li><a href="#">International Shipping</a></li>
+          <li><a href="#">Payment Options</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>RETURN &amp; WARRRANTY</h4>
+        <ul>
+          <li><a href="#">Returns &amp; Exchange Policy</a></li>
+          <li><a href="#">Returns Center</a></li>
+          <li><a href="#">Warranty Policy</a></li>
+          <li><a href="#">Warranty Registration</a></li>
+          <li><a href="#">Warranty Repair Center</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Furnitur &copy; Copyright 2020, Inc. All rights reserved</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="Pinterest">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+ 
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-hdr">
+      <h3>CART <span id="cartItemCount">(0)</span></h3>
+      <button class="cart-close" id="cartClose">&#x2715;</button>
+    </div>
+    <div class="cart-body" id="cartItems"></div>
+    <div class="cart-ftr" id="cartFtr" style="display:none">
+      <div class="cart-total-row">
+        <span>TOTAL</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="buy-now-btn" style="width:100%">CHECKOUT</button>
+      <button class="clear-btn" id="clearCartBtn">CLEAR CART</button>
+    </div>
+    <div class="cart-empty" id="cartEmpty">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="1"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <p>Your cart is empty</p>
+    </div>
+  </aside>
+ 
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+ 
+  
+  <script src="js/app.js"></script>
+</body>
+</html>
